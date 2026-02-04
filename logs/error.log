@@ -1,0 +1,14 @@
+[2026-02-04 14:20:04,188] [ERROR] [app_logger] User created failed
+Traceback (most recent call last):
+  File "D:\PostgreSQl an Prisma\logging\app\routers\user.py", line 10, in create_user_api
+    user = create_user(name, email)
+  File "D:\PostgreSQl an Prisma\logging\app\services\user_services.py", line 8, in create_user
+    raise Exception("invalid email")
+Exception: invalid email
+[2026-02-04 14:20:36,790] [ERROR] [app_logger] Payment Failed
+Traceback (most recent call last):
+  File "D:\PostgreSQl an Prisma\logging\app\routers\payment.py", line 10, in payment_api
+    result = process_payment(amount)
+  File "D:\PostgreSQl an Prisma\logging\app\services\payment_service.py", line 8, in process_payment
+    raise Exception("Invalid Amount")
+Exception: Invalid Amount

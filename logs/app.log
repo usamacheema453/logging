@@ -1,0 +1,41 @@
+[2026-02-04 14:10:43,010] [INFO] [app_logger] System health | CPU Usage: 0.0% | Memory Usage: 88.5%
+[2026-02-04 14:12:27,481] [INFO] [app_logger] System health | CPU Usage: 0.0% | Memory Usage: 94.1%
+[2026-02-04 14:19:13,949] [INFO] [app_logger] GET /Status: 404Time: 0.0012
+[2026-02-04 14:19:21,481] [INFO] [app_logger] GET /docsStatus: 200Time: 0.0007
+[2026-02-04 14:19:22,252] [INFO] [app_logger] GET /openapi.jsonStatus: 200Time: 0.0163
+[2026-02-04 14:19:42,472] [INFO] [app_logger] Health Check API Hit
+[2026-02-04 14:19:42,480] [INFO] [app_logger] GET /api/healthStatus: 200Time: 0.0166
+[2026-02-04 14:19:46,630] [INFO] [app_logger] Health Check API Hit
+[2026-02-04 14:19:46,632] [INFO] [app_logger] GET /api/healthStatus: 200Time: 0.0022
+[2026-02-04 14:20:04,183] [WARNING] [app_logger] Invalid email address
+[2026-02-04 14:20:04,188] [ERROR] [app_logger] User created failed
+Traceback (most recent call last):
+  File "D:\PostgreSQl an Prisma\logging\app\routers\user.py", line 10, in create_user_api
+    user = create_user(name, email)
+  File "D:\PostgreSQl an Prisma\logging\app\services\user_services.py", line 8, in create_user
+    raise Exception("invalid email")
+Exception: invalid email
+[2026-02-04 14:20:04,205] [INFO] [app_logger] POST /api/usersStatus: 500Time: 0.0225
+[2026-02-04 14:20:36,759] [WARNING] [app_logger] Invalid payment amount
+[2026-02-04 14:20:36,790] [ERROR] [app_logger] Payment Failed
+Traceback (most recent call last):
+  File "D:\PostgreSQl an Prisma\logging\app\routers\payment.py", line 10, in payment_api
+    result = process_payment(amount)
+  File "D:\PostgreSQl an Prisma\logging\app\services\payment_service.py", line 8, in process_payment
+    raise Exception("Invalid Amount")
+Exception: Invalid Amount
+[2026-02-04 14:20:36,847] [INFO] [app_logger] POST /api/paymentStatus: 500Time: 0.0903
+[2026-02-04 14:20:46,696] [INFO] [app_logger] Payment processed: 6
+[2026-02-04 14:20:46,700] [INFO] [app_logger] POST /api/paymentStatus: 200Time: 0.0042
+[2026-02-04 15:24:27,740] [INFO] [app_logger] GET /docsStatus: 200Time: 0.001
+[2026-02-04 15:24:29,685] [INFO] [app_logger] GET /openapi.jsonStatus: 200Time: 0.0312
+[2026-02-04 15:24:57,280] [INFO] [app_logger] upload request recevied: prod2.pdf
+[2026-02-04 15:24:57,292] [INFO] [app_logger] Saving image file to uploads/images\prod2.pdf
+[2026-02-04 15:24:57,306] [INFO] [app_logger] File saved successfully: prod2.pdf
+[2026-02-04 15:24:57,327] [INFO] [app_logger] uploaded completed: prod2.pdf
+[2026-02-04 15:24:57,355] [INFO] [app_logger] POST /api/uploadStatus: 200Time: 0.2608
+[2026-02-04 15:25:25,928] [INFO] [app_logger] upload request recevied: super-engineer-meme-happy-1768562437424.png
+[2026-02-04 15:25:25,930] [INFO] [app_logger] Saving pdf file to uploads/pdfs\super-engineer-meme-happy-1768562437424.png
+[2026-02-04 15:25:25,935] [INFO] [app_logger] File saved successfully: super-engineer-meme-happy-1768562437424.png
+[2026-02-04 15:25:25,936] [INFO] [app_logger] uploaded completed: super-engineer-meme-happy-1768562437424.png
+[2026-02-04 15:25:25,938] [INFO] [app_logger] POST /api/uploadStatus: 200Time: 0.0852
